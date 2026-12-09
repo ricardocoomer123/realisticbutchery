@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "realisticbutchery:block/roast_chicken_crust",
+    "platter": "realisticbutchery:block/roast_platter",
+    "crust": "realisticbutchery:block/roast_chicken_crust",
+    "inside": "realisticbutchery:block/roast_chicken_inside"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 2],
+      "to": [14, 1, 14],
+      "faces": {
+        "north": { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "east":  { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "south": { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "west":  { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#platter" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#platter" }
+      }
+    },
+    {
+      "from": [4, 1, 8],
+      "to": [12, 6, 12.5],
+      "faces": {
+        "north": { "uv": [4, 5, 12, 10], "texture": "#inside" },
+        "east":  { "uv": [8, 5, 12, 10], "texture": "#crust" },
+        "south": { "uv": [4, 5, 12, 10], "texture": "#crust" },
+        "west":  { "uv": [8, 5, 12, 10], "texture": "#crust" },
+        "up":    { "uv": [4, 8, 12, 12], "texture": "#crust" },
+        "down":  { "uv": [4, 8, 12, 12], "texture": "#crust" }
+      }
+    },
+    {
+      "from": [9.5, 3, 12.5],
+      "to": [11.8, 5.5, 14.2],
+      "faces": {
+        "east":  { "uv": [12, 3, 14, 6], "texture": "#crust" },
+        "south": { "uv": [9, 3, 12, 6], "texture": "#crust" },
+        "west":  { "uv": [12, 3, 14, 6], "texture": "#crust" },
+        "up":    { "uv": [9, 12, 12, 14], "texture": "#crust" },
+        "down":  { "uv": [9, 12, 12, 14], "texture": "#crust" }
+      }
+    }
+  ]
+}

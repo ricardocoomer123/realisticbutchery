@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 300,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "realisticbutchery:raw_chicken_leg"
+  },
+  "result": {
+    "id": "realisticbutchery:cooked_chicken_leg"
+  }
+}

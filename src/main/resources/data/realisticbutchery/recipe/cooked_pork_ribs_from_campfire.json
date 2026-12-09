@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "realisticbutchery:raw_pork_ribs"
+  },
+  "result": {
+    "id": "realisticbutchery:cooked_pork_ribs"
+  }
+}

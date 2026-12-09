@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "realisticbutchery:block/roast_chicken_crust",
+    "platter": "realisticbutchery:block/roast_platter",
+    "crust": "realisticbutchery:block/roast_chicken_crust",
+    "inside": "realisticbutchery:block/roast_chicken_inside"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 2],
+      "to": [14, 1, 14],
+      "faces": {
+        "north": { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "east":  { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "south": { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "west":  { "uv": [2, 14, 14, 15], "texture": "#platter" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#platter" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#platter" }
+      }
+    },
+    {
+      "from": [4, 1, 5.5],
+      "to": [12, 6.5, 12.5],
+      "faces": {
+        "north": { "uv": [4, 4, 12, 10], "texture": "#inside" },
+        "east":  { "uv": [5, 5, 12, 11], "texture": "#crust" },
+        "south": { "uv": [4, 5, 12, 11], "texture": "#crust" },
+        "west":  { "uv": [5, 5, 12, 11], "texture": "#crust" },
+        "up":    { "uv": [4, 5, 12, 12], "texture": "#crust" },
+        "down":  { "uv": [4, 5, 12, 12], "texture": "#crust" }
+      }
+    },
+    {
+      "from": [2.8, 2, 6],
+      "to": [4, 5, 10],
+      "faces": {
+        "north": { "uv": [6, 5, 8, 8], "texture": "#crust" },
+        "south": { "uv": [6, 5, 8, 8], "texture": "#crust" },
+        "west":  { "uv": [6, 5, 10, 8], "texture": "#crust" },
+        "up":    { "uv": [2, 6, 4, 10], "texture": "#crust" },
+        "down":  { "uv": [2, 6, 4, 10], "texture": "#crust" }
+      }
+    },
+    {
+      "from": [4.2, 3, 12.5],
+      "to": [6.5, 6, 14.5],
+      "faces": {
+        "east":  { "uv": [12, 3, 14, 6], "texture": "#crust" },
+        "south": { "uv": [4, 3, 7, 6], "texture": "#crust" },
+        "west":  { "uv": [12, 3, 14, 6], "texture": "#crust" },
+        "up":    { "uv": [4, 12, 7, 14], "texture": "#crust" },
+        "down":  { "uv": [4, 12, 7, 14], "texture": "#crust" }
+      }
+    },
+    {
+      "from": [9.5, 3, 12.5],
+      "to": [11.8, 6, 14.5],
+      "faces": {
+        "east":  { "uv": [12, 3, 14, 6], "texture": "#crust" },
+        "south": { "uv": [9, 3, 12, 6], "texture": "#crust" },
+        "west":  { "uv": [12, 3, 14, 6], "texture": "#crust" },
+        "up":    { "uv": [9, 12, 12, 14], "texture": "#crust" },
+        "down":  { "uv": [9, 12, 12, 14], "texture": "#crust" }
+      }
+    }
+  ]
+}

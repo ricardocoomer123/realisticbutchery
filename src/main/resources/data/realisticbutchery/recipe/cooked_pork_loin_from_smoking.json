@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "realisticbutchery:raw_pork_loin"
+  },
+  "result": {
+    "id": "realisticbutchery:cooked_pork_loin"
+  }
+}

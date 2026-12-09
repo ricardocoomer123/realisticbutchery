@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "facing=north,bites=0": { "model": "realisticbutchery:block/whole_roast_chicken_0" },
+    "facing=east,bites=0":  { "model": "realisticbutchery:block/whole_roast_chicken_0", "y": 90 },
+    "facing=south,bites=0": { "model": "realisticbutchery:block/whole_roast_chicken_0", "y": 180 },
+    "facing=west,bites=0":  { "model": "realisticbutchery:block/whole_roast_chicken_0", "y": 270 },
+
+    "facing=north,bites=1": { "model": "realisticbutchery:block/whole_roast_chicken_1" },
+    "facing=east,bites=1":  { "model": "realisticbutchery:block/whole_roast_chicken_1", "y": 90 },
+    "facing=south,bites=1": { "model": "realisticbutchery:block/whole_roast_chicken_1", "y": 180 },
+    "facing=west,bites=1":  { "model": "realisticbutchery:block/whole_roast_chicken_1", "y": 270 },
+
+    "facing=north,bites=2": { "model": "realisticbutchery:block/whole_roast_chicken_2" },
+    "facing=east,bites=2":  { "model": "realisticbutchery:block/whole_roast_chicken_2", "y": 90 },
+    "facing=south,bites=2": { "model": "realisticbutchery:block/whole_roast_chicken_2", "y": 180 },
+    "facing=west,bites=2":  { "model": "realisticbutchery:block/whole_roast_chicken_2", "y": 270 },
+
+    "facing=north,bites=3": { "model": "realisticbutchery:block/whole_roast_chicken_3" },
+    "facing=east,bites=3":  { "model": "realisticbutchery:block/whole_roast_chicken_3", "y": 90 },
+    "facing=south,bites=3": { "model": "realisticbutchery:block/whole_roast_chicken_3", "y": 180 },
+    "facing=west,bites=3":  { "model": "realisticbutchery:block/whole_roast_chicken_3", "y": 270 }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "realisticbutchery:raw_beef_ribs"
+  },
+  "result": {
+    "id": "realisticbutchery:cooked_beef_ribs"
+  }
+}

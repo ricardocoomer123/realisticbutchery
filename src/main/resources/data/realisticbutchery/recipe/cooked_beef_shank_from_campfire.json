@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "realisticbutchery:raw_beef_shank"
+  },
+  "result": {
+    "id": "realisticbutchery:cooked_beef_shank"
+  }
+}

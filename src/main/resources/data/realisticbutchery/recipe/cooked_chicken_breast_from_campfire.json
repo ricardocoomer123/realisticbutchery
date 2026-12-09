@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 300,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "realisticbutchery:raw_chicken_breast"
+  },
+  "result": {
+    "id": "realisticbutchery:cooked_chicken_breast"
+  }
+}

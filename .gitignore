@@ -1,0 +1,10 @@
+.gradle/
+build/
+logs/
+backups/
+out/
+libs/*.jar
+*.iml
+.idea/
+.vscode/
+run/

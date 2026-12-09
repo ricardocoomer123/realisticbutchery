@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 240,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "realisticbutchery:plucked_chicken"
+  },
+  "result": {
+    "id": "realisticbutchery:whole_roast_chicken"
+  }
+}

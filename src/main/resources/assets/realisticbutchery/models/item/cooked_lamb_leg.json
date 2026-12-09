@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realisticbutchery:item/cooked_lamb_leg"
+  }
+}

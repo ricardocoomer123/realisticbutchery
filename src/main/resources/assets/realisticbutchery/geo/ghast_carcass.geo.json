@@ -1,0 +1,130 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.ghast_carcass",
+        "texture_width": 64,
+        "texture_height": 32,
+        "visible_bounds_width": 2.333,
+        "visible_bounds_height": 3.333,
+        "visible_bounds_offset": [0, 0.55, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 6.5, 0]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [0, 6.5, 0]
+        },
+        {
+          "name": "body_core",
+          "parent": "body",
+          "pivot": [0, 6.4, 0],
+          "cubes": [
+            {"origin": [-7.55, -1.15, -7.55], "size": [15.1, 15.1, 15.1], "uv": {"north":{"uv":[0,0],"uv_size":[32,16]},"east":{"uv":[0,0],"uv_size":[32,16]},"south":{"uv":[0,0],"uv_size":[32,16]},"west":{"uv":[0,0],"uv_size":[32,16]},"up":{"uv":[0,0],"uv_size":[32,16]},"down":{"uv":[0,0],"uv_size":[32,16]}}}
+          ]
+        },
+        {
+          "name": "body_outer",
+          "parent": "body",
+          "pivot": [0, 6.5, 0],
+          "cubes": [
+            {"origin": [-8, -1.6, -8], "size": [16, 16, 16], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "stump_tent_l",
+          "parent": "body",
+          "pivot": [-3.75, -0.6, -5],
+          "cubes": [
+            {"origin": [-6.837, -1.52, -7.92], "size": [6.175, 6.4, 6.4], "uv": {"north":{"uv":[0,16],"uv_size":[32,16]},"east":{"uv":[0,16],"uv_size":[32,16]},"south":{"uv":[0,16],"uv_size":[32,16]},"west":{"uv":[0,16],"uv_size":[32,16]},"up":{"uv":[0,16],"uv_size":[32,16]},"down":{"uv":[0,16],"uv_size":[32,16]}}}
+          ]
+        },
+        {
+          "name": "tentacles_left",
+          "parent": "body",
+          "pivot": [-3.75, -0.6, -5],
+          "cubes": [
+            {"origin": [-4.75, -8.6, -6], "size": [2, 8, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_tentacle1",
+          "parent": "tentacles_left",
+          "pivot": [1.25, -0.6, -5],
+          "cubes": [
+            {"origin": [0.25, -13.6, -6], "size": [2, 13, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_tentacle6",
+          "parent": "tentacles_left",
+          "pivot": [-3.75, -0.6, 5],
+          "cubes": [
+            {"origin": [-4.75, -12.6, 4], "size": [2, 12, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_tentacle4",
+          "parent": "tentacles_left",
+          "pivot": [-1.25, -0.6, 0],
+          "cubes": [
+            {"origin": [-2.25, -11.6, -1], "size": [2, 11, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_tentacle3",
+          "parent": "tentacles_left",
+          "pivot": [-6.25, -0.6, 0],
+          "cubes": [
+            {"origin": [-7.25, -11.6, -1], "size": [2, 11, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "stump_tent_r",
+          "parent": "body",
+          "pivot": [6.25, -0.6, 5],
+          "cubes": [
+            {"origin": [3.975, -1.52, 1.8], "size": [3.945, 6.4, 6.12], "uv": {"north":{"uv":[0,16],"uv_size":[32,16]},"east":{"uv":[0,16],"uv_size":[32,16]},"south":{"uv":[0,16],"uv_size":[32,16]},"west":{"uv":[0,16],"uv_size":[32,16]},"up":{"uv":[0,16],"uv_size":[32,16]},"down":{"uv":[0,16],"uv_size":[32,16]}}}
+          ]
+        },
+        {
+          "name": "tentacles_right",
+          "parent": "body",
+          "pivot": [6.25, -0.6, 5],
+          "cubes": [
+            {"origin": [5.25, -12.6, 4], "size": [2, 12, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_tentacle7",
+          "parent": "tentacles_right",
+          "pivot": [1.25, -0.6, 5],
+          "cubes": [
+            {"origin": [0.25, -9.6, 4], "size": [2, 9, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_tentacle5",
+          "parent": "tentacles_right",
+          "pivot": [3.75, -0.6, 0],
+          "cubes": [
+            {"origin": [2.75, -10.6, -1], "size": [2, 10, 2], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_tentacle2",
+          "parent": "tentacles_right",
+          "pivot": [6.25, -0.6, -5],
+          "cubes": [
+            {"origin": [5.25, -9.6, -6], "size": [2, 9, 2], "uv": [0, 0]}
+          ]
+        }
+      ]
+    }
+  ]
+}

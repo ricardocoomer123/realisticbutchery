@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.realisticbutchery.mixin",
+  "plugin": "com.realisticbutchery.mixin.RealisticButcheryMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "sable.SablePlayerNoclipMixin"
+  ],
+  "client": [
+    "MouseHandlerMixin",
+    "CustomHeadLayerMixin",
+    "CameraMixin",
+    "sable.SableMobRagdollRendererMixin",
+    "sable.SableZeroGapAssemblyMixin",
+    "sable.SableZeroGapClientStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.shulker_carcass",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.333,
+        "visible_bounds_height": 2.333,
+        "visible_bounds_offset": [0, 0.55, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 4, 0]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [0, 4, 0]
+        },
+        {
+          "name": "core_inner",
+          "parent": "body",
+          "pivot": [0, 4, 0],
+          "cubes": [
+            {"origin": [-7.55, 0.45, -7.55], "size": [15.1, 7.1, 15.1], "uv": {"north":{"uv":[0,0],"uv_size":[32,32]},"east":{"uv":[0,0],"uv_size":[32,32]},"south":{"uv":[0,0],"uv_size":[32,32]},"west":{"uv":[0,0],"uv_size":[32,32]},"up":{"uv":[0,0],"uv_size":[32,32]},"down":{"uv":[0,0],"uv_size":[32,32]}}}
+          ]
+        },
+        {
+          "name": "body_outer",
+          "parent": "body",
+          "pivot": [0, 4, 0],
+          "cubes": [
+            {"origin": [-8, 0, -8], "size": [16, 8, 16], "uv": [0, 28]}
+          ]
+        },
+        {
+          "name": "stump_head",
+          "parent": "body",
+          "pivot": [0, 7.7, 0],
+          "cubes": [
+            {"origin": [-1.95, 6.1, -1.95], "size": [3.9, 1.82, 3.9], "uv": {"north":{"uv":[0,32],"uv_size":[32,32]},"east":{"uv":[0,32],"uv_size":[32,32]},"south":{"uv":[0,32],"uv_size":[32,32]},"west":{"uv":[0,32],"uv_size":[32,32]},"up":{"uv":[0,32],"uv_size":[32,32]},"down":{"uv":[0,32],"uv_size":[32,32]}}}
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [0, 12, 0],
+          "cubes": [
+            {"origin": [-3, 6, -3], "size": [6, 6, 6], "uv": [0, 52]}
+          ]
+        },
+        {
+          "name": "prep_zones",
+          "parent": "body",
+          "pivot": [0, 4, 0]
+        },
+        {
+          "name": "shell_front",
+          "parent": "prep_zones",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {"origin": [-8, 4, -8], "size": [16, 12, 16], "uv": [0, 0]}
+          ]
+        }
+      ]
+    }
+  ]
+}

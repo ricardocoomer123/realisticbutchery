@@ -1,0 +1,134 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.bee_carcass",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.958,
+        "visible_bounds_height": 1.75,
+        "visible_bounds_offset": [0, 0.55, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 4.5, 0]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [0, 4.5, 0]
+        },
+        {
+          "name": "body_core",
+          "parent": "body",
+          "pivot": [0, 5.5, 0],
+          "cubes": [
+            {"origin": [-3.05, 2.45, -4.55], "size": [6.1, 6.1, 9.1], "uv": {"north":{"uv":[0,0],"uv_size":[32,32]},"east":{"uv":[0,0],"uv_size":[32,32]},"south":{"uv":[0,0],"uv_size":[32,32]},"west":{"uv":[0,0],"uv_size":[32,32]},"up":{"uv":[0,0],"uv_size":[32,32]},"down":{"uv":[0,0],"uv_size":[32,32]}}}
+          ]
+        },
+        {
+          "name": "body_outer",
+          "parent": "body",
+          "pivot": [0, 4.5, 0],
+          "cubes": [
+            {"origin": [-3.5, 0, -2], "size": [7, 2, 0], "uv": [26, 1]}
+          ]
+        },
+        {
+          "name": "v_middle_legs",
+          "parent": "body_outer",
+          "pivot": [1.5, 2, 0],
+          "cubes": [
+            {"origin": [-3.5, 0, 0], "size": [7, 2, 0], "uv": [26, 3]}
+          ]
+        },
+        {
+          "name": "v_body",
+          "parent": "body_outer",
+          "pivot": [0, 5, 0],
+          "cubes": [
+            {"origin": [-3.5, 2, -5], "size": [7, 7, 10], "uv": [0, 0]}
+          ]
+        },
+        {
+          "name": "v_right_antenna",
+          "parent": "v_body",
+          "pivot": [0, 7, -5],
+          "cubes": [
+            {"origin": [-2.5, 7, -8], "size": [1, 2, 3], "uv": [2, 3]}
+          ]
+        },
+        {
+          "name": "v_stinger",
+          "parent": "v_body",
+          "pivot": [0, 5, 0],
+          "cubes": [
+            {"origin": [0, 5, 5], "size": [0, 1, 2], "uv": [26, 7]}
+          ]
+        },
+        {
+          "name": "v_left_antenna",
+          "parent": "v_body",
+          "pivot": [0, 7, -5],
+          "cubes": [
+            {"origin": [1.5, 7, -8], "size": [1, 2, 3], "uv": [2, 0]}
+          ]
+        },
+        {
+          "name": "v_back_legs",
+          "parent": "body_outer",
+          "pivot": [1.5, 2, 2],
+          "cubes": [
+            {"origin": [-3.5, 0, 2], "size": [7, 2, 0], "uv": [26, 5]}
+          ]
+        },
+        {
+          "name": "stump_wing_l",
+          "parent": "body",
+          "pivot": [1.5, 8.7, -3],
+          "cubes": [
+            {"origin": [0.1, 8.4, -4.92], "size": [2.8, 0.52, 4], "uv": {"north":{"uv":[0,32],"uv_size":[32,32]},"east":{"uv":[0,32],"uv_size":[32,32]},"south":{"uv":[0,32],"uv_size":[32,32]},"west":{"uv":[0,32],"uv_size":[32,32]},"up":{"uv":[0,32],"uv_size":[32,32]},"down":{"uv":[0,32],"uv_size":[32,32]}}}
+          ]
+        },
+        {
+          "name": "wing_left",
+          "parent": "body",
+          "pivot": [1.5, 9, -3]
+        },
+        {
+          "name": "v_left_wing",
+          "parent": "wing_left",
+          "pivot": [1.5, 9, -3],
+          "rotation": [0, 15, 0],
+          "cubes": [
+            {"origin": [1.5, 9, -3], "size": [9, 0, 6], "inflate": 0.001, "mirror": true, "uv": [0, 18]}
+          ]
+        },
+        {
+          "name": "stump_wing_r",
+          "parent": "body",
+          "pivot": [-1.5, 8.7, -3],
+          "cubes": [
+            {"origin": [-2.9, 8.4, -4.92], "size": [2.8, 0.52, 4], "uv": {"north":{"uv":[0,32],"uv_size":[32,32]},"east":{"uv":[0,32],"uv_size":[32,32]},"south":{"uv":[0,32],"uv_size":[32,32]},"west":{"uv":[0,32],"uv_size":[32,32]},"up":{"uv":[0,32],"uv_size":[32,32]},"down":{"uv":[0,32],"uv_size":[32,32]}}}
+          ]
+        },
+        {
+          "name": "wing_right",
+          "parent": "body",
+          "pivot": [-1.5, 9, -3]
+        },
+        {
+          "name": "v_right_wing",
+          "parent": "wing_right",
+          "pivot": [-1.5, 9, -3],
+          "rotation": [0, -15, 0],
+          "cubes": [
+            {"origin": [-10.5, 9, -3], "size": [9, 0, 6], "inflate": 0.001, "uv": [0, 18]}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.butcher_knife",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [0, 0, -0.35]
+      },
+      "bones": [
+        {
+          "name": "knife_root",
+          "pivot": [0, 0, 0]
+        },
+        {
+          "name": "handle",
+          "parent": "knife_root",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-0.75, -0.95, -1.6],
+              "size": [1.5, 1.9, 5.2],
+              "uv": {
+                "north": { "uv": [74, 0], "uv_size": [54, 64] },
+                "east":  { "uv": [74, 0], "uv_size": [54, 64] },
+                "south": { "uv": [74, 0], "uv_size": [54, 64] },
+                "west":  { "uv": [74, 0], "uv_size": [54, 64] },
+                "up":    { "uv": [74, 0], "uv_size": [54, 64] },
+                "down":  { "uv": [74, 0], "uv_size": [54, 64] }
+              }
+            },
+            {
+              "origin": [-0.92, -1.15, -2.6],
+              "size": [1.84, 2.3, 1.0],
+              "uv": {
+                "north": { "uv": [64, 0], "uv_size": [10, 64] },
+                "east":  { "uv": [64, 0], "uv_size": [10, 64] },
+                "south": { "uv": [64, 0], "uv_size": [10, 64] },
+                "west":  { "uv": [64, 0], "uv_size": [10, 64] },
+                "up":    { "uv": [64, 0], "uv_size": [10, 64] },
+                "down":  { "uv": [64, 0], "uv_size": [10, 64] }
+              }
+            },
+            {
+              "origin": [-0.85, -1.05, 3.6],
+              "size": [1.7, 2.1, 0.5],
+              "uv": {
+                "north": { "uv": [64, 0], "uv_size": [10, 64] },
+                "east":  { "uv": [64, 0], "uv_size": [10, 64] },
+                "south": { "uv": [64, 0], "uv_size": [10, 64] },
+                "west":  { "uv": [64, 0], "uv_size": [10, 64] },
+                "up":    { "uv": [64, 0], "uv_size": [10, 64] },
+                "down":  { "uv": [64, 0], "uv_size": [10, 64] }
+              }
+            }
+          ]
+        },
+        {
+          "name": "blade",
+          "parent": "knife_root",
+          "pivot": [0, 0, -2.6],
+          "cubes": [
+            {
+              "origin": [-0.46, 0.75, -12.8],
+              "size": [0.92, 0.65, 10.2],
+              "uv": {
+                "north": { "uv": [0, 0], "uv_size": [64, 4] },
+                "east":  { "uv": [0, 0], "uv_size": [64, 4] },
+                "south": { "uv": [0, 0], "uv_size": [64, 4] },
+                "west":  { "uv": [0, 0], "uv_size": [64, 4] },
+                "up":    { "uv": [0, 0], "uv_size": [64, 4] },
+                "down":  { "uv": [0, 0], "uv_size": [64, 4] }
+              }
+            },
+            {
+              "origin": [-0.3, -2.55, -12.8],
+              "size": [0.6, 3.3, 10.2],
+              "uv": {
+                "north": { "uv": [0, 6], "uv_size": [64, 48] },
+                "east":  { "uv": [0, 5], "uv_size": [64, 49] },
+                "south": { "uv": [0, 6], "uv_size": [64, 48] },
+                "west":  { "uv": [0, 5], "uv_size": [64, 49] },
+                "up":    { "uv": [0, 6], "uv_size": [64, 48] },
+                "down":  { "uv": [0, 6], "uv_size": [64, 48] }
+              }
+            },
+            {
+              "origin": [-0.14, -3.35, -12.5],
+              "size": [0.28, 0.8, 9.9],
+              "uv": {
+                "north": { "uv": [0, 54], "uv_size": [64, 10] },
+                "east":  { "uv": [0, 54], "uv_size": [64, 10] },
+                "south": { "uv": [0, 54], "uv_size": [64, 10] },
+                "west":  { "uv": [0, 54], "uv_size": [64, 10] },
+                "up":    { "uv": [0, 54], "uv_size": [64, 10] },
+                "down":  { "uv": [0, 54], "uv_size": [64, 10] }
+              }
+            },
+            {
+              "origin": [-0.2, -2.95, -13.1],
+              "size": [0.4, 3.7, 0.3],
+              "uv": {
+                "north": { "uv": [0, 54], "uv_size": [64, 10] },
+                "east":  { "uv": [0, 54], "uv_size": [64, 10] },
+                "south": { "uv": [0, 54], "uv_size": [64, 10] },
+                "west":  { "uv": [0, 54], "uv_size": [64, 10] },
+                "up":    { "uv": [0, 54], "uv_size": [64, 10] },
+                "down":  { "uv": [0, 54], "uv_size": [64, 10] }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

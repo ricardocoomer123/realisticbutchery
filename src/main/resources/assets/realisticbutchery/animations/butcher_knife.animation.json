@@ -1,0 +1,50 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "anim.idle": {
+      "loop": true
+    },
+    "anim.cleaver_chop": {
+      "animation_length": 0.44,
+      "bones": {
+        "knife_root": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.06": { "vector": [-10, 0, -3], "easing": "easeOutSine" },
+            "0.14": { "vector": [52, 0, 4], "easing": "easeInQuad" },
+            "0.24": { "vector": [56, 0, 2], "easing": "easeOutSine" },
+            "0.44": { "vector": [0, 0, 0], "easing": "easeOutBack" }
+          },
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.06": { "vector": [0, 0.7, 0.5], "easing": "easeOutSine" },
+            "0.14": { "vector": [0, -2.7, -2.1], "easing": "easeInQuad" },
+            "0.24": { "vector": [0, -3.0, -2.3], "easing": "easeOutSine" },
+            "0.44": { "vector": [0, 0, 0], "easing": "easeOutBack" }
+          }
+        }
+      }
+    },
+    "anim.cleaver_followthrough": {
+      "animation_length": 0.44,
+      "bones": {
+        "knife_root": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.06": { "vector": [-10, 0, -3], "easing": "easeOutSine" },
+            "0.14": { "vector": [52, 0, 4], "easing": "easeInQuad" },
+            "0.24": { "vector": [56, 0, 2], "easing": "easeOutSine" },
+            "0.44": { "vector": [0, 0, 0], "easing": "easeOutBack" }
+          },
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.06": { "vector": [0, 0.7, 0.5], "easing": "easeOutSine" },
+            "0.14": { "vector": [0, -2.7, -2.1], "easing": "easeInQuad" },
+            "0.24": { "vector": [0, -3.0, -2.3], "easing": "easeOutSine" },
+            "0.44": { "vector": [0, 0, 0], "easing": "easeOutBack" }
+          }
+        }
+      }
+    }
+  }
+}
